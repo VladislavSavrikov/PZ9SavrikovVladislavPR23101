@@ -1,3 +1,15 @@
 <resources>
     <string name="app_name">PZ91ValovMaximPR23101</string>
+    <string name="user">Ivanov</string>
+    <string name="password">*******</string>
+    <string name="userdesc">Username</string>
+    <string name="passworddesc">Password</string>
+    <string name="sign_in">Sign in</string>
+    <string name="sign_out">Sign out</string>
+    <string name="address_1">Address 1</string>
+    <string name="address_2">Address 2</string>
+    <string name="address_3">Address 3</string>
+    <string name="address_4">Address 4</string>
+    <string name="address_5">Address 5</string>
+    <string name="address_6">Address 6</string>
 </resources>
